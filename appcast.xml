@@ -2,5 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Velin</title>
+    <item>
+      <title>Velin 0.9</title>
+      <pubDate>Wed, 11 Nov 2026 09:43:36 +0000</pubDate>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First public beta. Stickies from the menu bar, Folio's wall, notes that come back, Cloak, images, code and tables, and updates that install themselves.</p>]]></description>
+      <enclosure url="https://github.com/nshizirunguwilson/velin-releases/releases/download/v0.9-63/Velin-0.9-63.zip" type="application/octet-stream" sparkle:edSignature="3NXMsC5Lfy07JHEdnhJJEWbad+vHF908VOJKGuwh+yRchkEsrb17xKVcDO835AY5Uj3sfDoRCNH5od67k8S5Dw==" length="2893490" />
+    </item>
   </channel>
 </rss>
